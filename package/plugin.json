@@ -1,0 +1,63 @@
+{
+  "format": "penteract-plugin",
+  "manifestVersion": 2,
+  "id": "moreobjects.depot",
+  "name": "Penteract Object Depot",
+  "version": "1.0.0",
+  "summary": "Find a free 3D object in a library and put it in the world at its real size.",
+  "author": { "name": "Penteract" },
+  "license": "MIT",
+  "icon": "icons/icon.png",
+  "tags": ["ui", "library", "utility"],
+  "services": [
+    {
+      "id": "search",
+      "host": "3d.shep.bot",
+      "label": "3D Asset Server",
+      "purpose": "Search 28 free 3D libraries for one model while this panel is open."
+    },
+    {
+      "id": "pictures-polyhaven",
+      "host": "cdn.polyhaven.com",
+      "label": "Poly Haven pictures",
+      "purpose": "Read a Poly Haven result's preview picture, once, and keep it in this plugin's preview cache."
+    },
+    {
+      "id": "pictures-wikimedia",
+      "host": "thumb.wikimedia.org",
+      "label": "Wikimedia pictures",
+      "purpose": "Read a Wikimedia Commons result's preview picture, once, and keep it in this plugin's preview cache."
+    },
+    {
+      "id": "pictures-gazebo",
+      "host": "fuel.gazebosim.org",
+      "label": "Gazebo Fuel pictures",
+      "purpose": "Read a Gazebo Fuel result's preview picture, once, and keep it in this plugin's preview cache."
+    },
+    {
+      "id": "files-polyfork",
+      "host": "polyfork.dev",
+      "label": "PolyFork files",
+      "purpose": "Download the GLB a PolyFork result names in its file list, so it can be placed in the world at its own size."
+    },
+    {
+      "id": "files-polyhaven",
+      "host": "dl.polyhaven.org",
+      "label": "Poly Haven files",
+      "purpose": "Download the FBX a Poly Haven result names when it offers no single GLB, so the model can be placed at its own size."
+    }
+  ],
+  "settings": [
+    {
+      "key": "sketchfabKey",
+      "label": "Sketchfab API key",
+      "type": "string",
+      "default": "",
+      "maxLength": 128,
+      "placeholder": "Optional. Sketchfab is only used when a key is here.",
+      "secret": true
+    }
+  ],
+  "limits": { "pageSize": 24, "tags": 6 },
+  "contributes": { "services": "services/", "panels": "panels/" }
+}

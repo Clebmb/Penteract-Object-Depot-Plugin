@@ -1,0 +1,31 @@
+{
+  "id": "objects",
+  "title": "Object Depot",
+  "service": "search",
+  "search": { "label": "Search objects", "placeholder": "chair, lamp, crate…" },
+  "filters": [],
+  "filterNote": "This store ignores every filter parameter: licence, format, category and provider all gave the same results (measured 13 December 2026).",
+  "links": [
+    {
+      "id": "threedassets",
+      "label": "3dassets.dev",
+      "url": "https://3dassets.dev",
+      "note": "Link only: 22,849 CC0 assets. This plugin does not search it."
+    },
+    {
+      "id": "polyhaven",
+      "label": "Poly Haven",
+      "url": "https://polyhaven.com/models",
+      "note": "The store itself; the search above already includes its models."
+    },
+    {
+      "id": "gobkit",
+      "label": "Gobkit",
+      "url": "https://gobkit.com",
+      "note": "Free GLB library. Free tier is non-commercial with credit; check before commercial use."
+    }
+  ],
+  "actions": [
+    { "id": "import-object", "label": "Import object", "action": "importObject" }
+  ]
+}

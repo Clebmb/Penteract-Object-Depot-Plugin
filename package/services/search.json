@@ -1,0 +1,29 @@
+{
+  "id": "search",
+  "service": "search",
+  "search": {
+    "path": "/v1/search?type=model&free=true&limit=24",
+    "query": "q",
+    "resultPath": "results",
+    "fields": {
+      "id": "id",
+      "title": "title",
+      "subtitle": "license.name",
+      "store": "provider",
+      "image": "thumbnailUrl",
+      "tags": "tags"
+    },
+    "exclude": { "field": "provider", "values": ["grab3d"] }
+  },
+  "detail": {
+    "path": "/v1/assets/{id}",
+    "fields": {
+      "id": "id",
+      "title": "title",
+      "subtitle": "license.name",
+      "store": "provider",
+      "image": "thumbnailUrl",
+      "tags": "tags"
+    }
+  }
+}
